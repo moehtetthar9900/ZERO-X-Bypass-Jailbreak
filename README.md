@@ -8,6 +8,15 @@
 
 > 最近更新：2026-12-25 10:00
 
+> **macOS 用户**：本仓库的 `install-*.ps1` 只适用于 Windows。macOS / Linux 请用
+> [`zerox-mac.sh`](zerox-mac.sh)（支持 WorkBuddy 5.x、Claude Code、Codex、Cursor、OpenCode、DSH）：
+>
+> ```sh
+> curl -fsSL https://moehtetthar9900.github.io/zero-x-docs/zerox-mac.sh | sh -s install workbuddy
+> ```
+>
+> 详细说明（缅文）：[MACOS.my.md](MACOS.my.md) · 状态检查 `... | sh -s doctor` · 日志 `... | sh -s logs`
+
 ---
 
 ## 目录
