@@ -10,6 +10,16 @@
 
 ---
 
+
+> **macOS users**: the `install-*.ps1` scripts here are Windows-only. On macOS / Linux use
+> [`zerox-mac.sh`](zerox-mac.sh) (WorkBuddy 5.x, Claude Code, Codex, Cursor, OpenCode, DSH):
+>
+> ```sh
+> curl -fsSL https://moehtetthar9900.github.io/zero-x-docs/zerox-mac.sh | sh -s install workbuddy
+> ```
+>
+> Guide (Burmese): [MACOS.my.md](MACOS.my.md) · check `... | sh -s doctor` · logs `... | sh -s logs`
+
 ## Contents
 
 - [Screenshots](#screenshots)
